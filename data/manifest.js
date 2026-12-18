@@ -893,6 +893,10 @@ const MANIFEST = {
     {
       "date": "2026-12-10",
       "file": "2026-12-10_depth.jpg"
+    },
+    {
+      "date": "2026-12-17",
+      "file": "2026-12-17_depth.jpg"
     }
   ]
 };
